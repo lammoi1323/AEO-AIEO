@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEO & AIEO – Tối ưu hóa cho AI và Answer Engines</title>
+  <meta name="description" content="AEO và AIEO là gì? Tìm hiểu các kỹ thuật tối ưu hóa nội dung cho kỷ nguyên AI." />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "AEO là gì?",
+        "acceptedAnswer": { "@type": "Answer", "text": "AEO (Answer Engine Optimization) là tối ưu hóa nội dung để được Google Featured Snippets, Siri, Alexa chọn làm câu trả lời trực tiếp." }
+      },
+      {
+        "@type": "Question",
+        "name": "AIEO là gì?",
+        "acceptedAnswer": { "@type": "Answer", "text": "AIEO (AI Engine Optimization) là tối ưu hóa nội dung để được các AI chatbot như ChatGPT, Gemini, Claude trích dẫn và đề xuất." }
+      },
+      {
+        "@type": "Question",
+        "name": "Sự khác biệt giữa SEO, AEO và AIEO là gì?",
+        "acceptedAnswer": { "@type": "Answer", "text": "SEO giúp website được tìm thấy qua từ khóa. AEO giúp nội dung trở thành câu trả lời trực tiếp. AIEO giúp nội dung được AI chatbot tin tưởng và trích dẫn." }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AEO và AIEO – Tối ưu hóa nội dung cho kỷ nguyên AI",
+    "datePublished": "2025-05-20",
+    "dateModified": "2025-05-20",
+    "author": { "@type": "Person", "name": "Nhóm F – Thứ 7 Ca 1" }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Cách triển khai AEO cho website",
+    "step": [
+      { "@type": "HowToStep", "name": "Nghiên cứu câu hỏi người dùng", "text": "Dùng Google PAA, AnswerThePublic để tìm câu hỏi phổ biến." },
+      { "@type": "HowToStep", "name": "Viết nội dung Q&A", "text": "Tạo câu trả lời ngắn gọn 40-60 từ." },
+      { "@type": "HowToStep", "name": "Thêm Schema FAQ", "text": "Dùng JSON-LD để đánh dấu nội dung FAQ." },
+      { "@type": "HowToStep", "name": "Tối ưu tốc độ trang", "text": "Đảm bảo Core Web Vitals đạt chuẩn." }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#dinh-nghia">Định nghĩa</a></li>
+    <li><a href="#ky-thuat">Kỹ thuật</a></li>
+    <li><a href="#so-sanh">So sánh</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#huong-dan">Hướng dẫn</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>AEO &amp; AIEO</h1>
+  <p>Tối ưu hóa nội dung cho kỷ nguyên AI và Answer Engines</p>
+  <p>Bài tập 04 – Nhóm F – Thứ 7 Ca 1</p>
+</header>
+
+<main>
+
+  <section id="dinh-nghia">
+    <h2>1. AEO và AIEO là gì?</h2>
+    <p>Trong kỷ nguyên AI, người dùng không chỉ tìm kiếm mà muốn nhận câu trả lời ngay lập tức. AEO và AIEO giúp nội dung của bạn trở thành nguồn trả lời đó.</p>
+    <div class="card-grid">
+      <div class="card">
+        <h3>AEO – Answer Engine Optimization</h3>
+        <p>Tối ưu hóa nội dung để được các <strong>công cụ trả lời tự động</strong> như Google Featured Snippets, Siri, Alexa chọn làm câu trả lời trực tiếp.</p>
+        <p>Mục tiêu: xuất hiện ở <strong>Position Zero</strong> – trước cả kết quả #1 truyền thống.</p>
+      </div>
+      <div class="card aieo">
+        <h3>AIEO – AI Engine Optimization</h3>
+        <p>Tối ưu hóa nội dung để được các <strong>AI chatbot</strong> như ChatGPT, Gemini, Claude, Copilot trích dẫn và đề xuất khi trả lời người dùng.</p>
+        <p>Mục tiêu: trở thành nguồn thông tin mà <strong>AI tin tưởng</strong> và nhắc đến.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ky-thuat">
+    <h2>2. Các kỹ thuật triển khai</h2>
+
+    <h3>2.1. Tối ưu Featured Snippets (AEO)</h3>
+    <ul class="tech-list">
+      <li>Viết câu trả lời ngắn 40–60 từ ngay dưới heading câu hỏi</li>
+      <li>Dùng heading H2/H3 dạng câu hỏi: "X là gì?", "Cách làm Y như thế nào?"</li>
+      <li>Sử dụng danh sách, bảng để Google dễ trích xuất</li>
+    </ul>
+
+    <h3>2.2. Schema Markup (AEO + AIEO)</h3>
+    <ul class="tech-list">
+      <li><strong>FAQPage Schema:</strong> Đánh dấu cặp câu hỏi – câu trả lời</li>
+      <li><strong>HowTo Schema:</strong> Đánh dấu bài hướng dẫn theo từng bước</li>
+      <li><strong>Article Schema:</strong> Đánh dấu bài viết với tác giả, ngày đăng</li>
+      <li><strong>Organization Schema:</strong> Khai báo thông tin tổ chức cho AI nhận diện</li>
+    </ul>
+
+    <h3>2.3. Voice Search Optimization (AEO)</h3>
+    <ul class="tech-list">
+      <li>Dùng ngôn ngữ tự nhiên như cách người thật nói chuyện</li>
+      <li>Tập trung vào long-tail keywords dạng câu hỏi</li>
+      <li>Tối ưu tốc độ trang, đảm bảo website mobile-friendly</li>
+    </ul>
+
+    <h3>2.4. E-E-A-T – Xây dựng uy tín (AIEO)</h3>
+    <ul class="tech-list">
+      <li><strong>Experience:</strong> Thể hiện trải nghiệm thực tế với chủ đề</li>
+      <li><strong>Expertise:</strong> Nội dung viết bởi chuyên gia trong lĩnh vực</li>
+      <li><strong>Authoritativeness:</strong> Được các trang uy tín khác trích dẫn</li>
+      <li><strong>Trustworthiness:</strong> Thông tin chính xác, có nguồn rõ ràng</li>
+    </ul>
+
+    <h3>2.5. Cập nhật nội dung thường xuyên (AIEO)</h3>
+    <ul class="tech-list">
+      <li>AI ưu tiên nội dung mới nhất và được cập nhật thường xuyên</li>
+      <li>Ghi rõ ngày xuất bản và ngày cập nhật cuối cùng</li>
+      <li>Review và cập nhật nội dung cũ ít nhất mỗi 6 tháng</li>
+    </ul>
+  </section>
+
+  <section id="so-sanh">
+    <h2>3. So sánh SEO – AEO – AIEO</h2>
+    <p>Ba chiến lược bổ sung cho nhau, không phải thay thế nhau.</p>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Tiêu chí</th>
+            <th>SEO</th>
+            <th>AEO</th>
+            <th>AIEO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nền tảng</td>
+            <td>Google, Bing</td>
+            <td>Featured Snippets, Siri, Alexa</td>
+            <td>ChatGPT, Gemini, Claude</td>
+          </tr>
+          <tr>
+            <td>Mục tiêu</td>
+            <td>Thứ hạng từ khóa</td>
+            <td>Position Zero / PAA</td>
+            <td>Được AI trích dẫn</td>
+          </tr>
+          <tr>
+            <td>Định dạng nội dung</td>
+            <td>Bài dài, nhiều từ khóa</td>
+            <td>Q&amp;A ngắn, 40–60 từ</td>
+            <td>Có cấu trúc, nguồn trích dẫn</td>
+          </tr>
+          <tr>
+            <td>Schema quan trọng</td>
+            <td>Không bắt buộc</td>
+            <td>FAQ, HowTo, Article</td>
+            <td>Organization, Speakable</td>
+          </tr>
+          <tr>
+            <td>Yếu tố chính</td>
+            <td>Backlinks, On-page</td>
+            <td>Câu trả lời rõ ràng</td>
+            <td>E-E-A-T, uy tín, cập nhật</td>
+          </tr>
+          <tr>
+            <td>Đo lường</td>
+            <td>Ranking, Traffic</td>
+            <td>Snippet impressions</td>
+            <td>AI mentions, Brand awareness</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>4. Câu hỏi thường gặp (FAQ)</h2>
+    <p>Nội dung được đánh dấu FAQPage Schema để tối ưu AEO.</p>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">AEO là gì? Tại sao quan trọng năm 2025?</button>
+      <div class="faq-answer">AEO (Answer Engine Optimization) là tối ưu hóa nội dung để được Google Featured Snippets, Siri, Alexa chọn làm câu trả lời trực tiếp. Quan trọng vì hơn 50% tìm kiếm hiện nay là voice search – người dùng muốn câu trả lời ngay, không phải danh sách link.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">AIEO là gì? Khác AEO ở điểm nào?</button>
+      <div class="faq-answer">AIEO (AI Engine Optimization) tối ưu nội dung để được AI chatbot như ChatGPT, Gemini, Claude trích dẫn. Trong khi AEO nhắm vào công cụ tìm kiếm truyền thống, AIEO nhắm vào mô hình AI thế hệ mới.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">Schema FAQ đặt ở đâu trên website?</button>
+      <div class="faq-answer">Schema FAQ đặt trong thẻ &lt;head&gt; dưới dạng JSON-LD. Nội dung Schema phải khớp với nội dung thực trên trang. Google có thể hiển thị 2–3 câu hỏi từ Schema FAQ trực tiếp trên trang kết quả tìm kiếm.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">E-E-A-T là gì và tại sao quan trọng với AIEO?</button>
+      <div class="faq-answer">E-E-A-T gồm: Experience, Expertise, Authoritativeness, Trustworthiness. Đây là bộ tiêu chí Google và AI dùng để đánh giá nội dung. Nội dung E-E-A-T cao được AI tin tưởng và trích dẫn nhiều hơn.</div>
+    </div>
+  </section>
+
+  <section id="huong-dan">
+    <h2>5. Hướng dẫn triển khai AEO từng bước</h2>
+
+    <div class="step">
+      <div class="step-number">1</div>
+      <div>
+        <h3>Nghiên cứu câu hỏi của người dùng</h3>
+        <p>Dùng Google "People Also Ask", AnswerThePublic.com để tìm các câu hỏi phổ biến trong lĩnh vực.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">2</div>
+      <div>
+        <h3>Cấu trúc nội dung dạng Q&amp;A</h3>
+        <p>Dùng heading H2/H3 dưới dạng câu hỏi. Sau mỗi heading, viết câu trả lời ngắn 40–60 từ.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">3</div>
+      <div>
+        <h3>Thêm Schema FAQPage bằng JSON-LD</h3>
+        <p>Tạo đoạn JSON-LD với type "FAQPage" và thêm vào thẻ &lt;head&gt;. Test bằng Google Rich Results Test.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">4</div>
+      <div>
+        <h3>Tối ưu tốc độ và mobile</h3>
+        <p>Đảm bảo Core Web Vitals đạt chuẩn: LCP &lt; 2.5s, FID &lt; 100ms, CLS &lt; 0.1.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-number">5</div>
+      <div>
+        <h3>Theo dõi và cập nhật thường xuyên</h3>
+        <p>Dùng Google Search Console theo dõi Featured Snippet impressions. Cập nhật nội dung khi thông tin thay đổi.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Bài tập 04 &bull; Nhóm F – Thứ 7 Ca 1 &bull; Môn: SEO &amp; Digital Marketing &bull; Tháng 5/2025</p>
+  <p>Áp dụng: FAQPage Schema &bull; HowTo Schema &bull; Article Schema &bull; AEO &amp; AIEO best practices</p>
+</footer>
+
+<script>
+  function toggleFaq(btn) {
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(el) {
+      el.classList.remove('open');
+    });
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+
+</body>
+</html>
